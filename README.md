@@ -20,7 +20,7 @@ This project analyzes the Olist Ecommerce dataset to identify sales trends, cust
 ## Dashboards
 
 ### Excel Dashboard
-![Excel Dashboard](Excel/Olist_Excel_Dashboard.png)
+![Excel Dashboard](Olist_Excel_Dashboard.png)
 
 ### Power BI Dashboard
 ![Power BI Dashboard](PowerBI/PowerBI_Dashboard.png)
